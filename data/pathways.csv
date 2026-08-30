@@ -1,0 +1,9 @@
+domain,pathway,category,count
+Metabolism,Carbon,Glycolysis,42
+Metabolism,Carbon,TCA cycle,31
+Metabolism,Nitrogen,Assimilation,18
+Information,Replication,DNA replication,27
+Information,Translation,Ribosome,54
+Cellular,Transport,ABC transporters,46
+Cellular,Stress,Oxidative stress,22
+Cellular,Motility,Flagellum,29

@@ -1,0 +1,145 @@
+subject,time_hours,treatment,value
+S01,0,control,7.071876
+S01,2,control,15.439371
+S01,4,control,16.68864
+S01,8,control,14.756511
+S01,12,control,14.394884
+S01,24,control,18.250506
+S02,0,control,4.7749463
+S02,2,control,11.669592
+S02,4,control,12.281015
+S02,8,control,15.703486
+S02,12,control,14.709133
+S02,24,control,11.905588
+S03,0,control,4.9896484
+S03,2,control,10.112635
+S03,4,control,9.1879251
+S03,8,control,11.838594
+S03,12,control,13.293904
+S03,24,control,10.521723
+S04,0,control,6.59315
+S04,2,control,8.5431769
+S04,4,control,14.687067
+S04,8,control,14.250503
+S04,12,control,11.976021
+S04,24,control,11.002334
+S05,0,control,5.6952775
+S05,2,control,15.258109
+S05,4,control,21.706264
+S05,8,control,16.295223
+S05,12,control,19.289658
+S05,24,control,16.565998
+S06,0,control,9.3239635
+S06,2,control,16.539266
+S06,4,control,15.205353
+S06,8,control,17.143879
+S06,12,control,17.331566
+S06,24,control,13.746171
+S07,0,control,10.633813
+S07,2,control,13.753633
+S07,4,control,15.934177
+S07,8,control,19.607487
+S07,12,control,16.656347
+S07,24,control,14.057073
+S08,0,control,8.3257338
+S08,2,control,14.538815
+S08,4,control,17.902396
+S08,8,control,16.540952
+S08,12,control,17.849442
+S08,24,control,14.823113
+S01,0,compound A,6.1861759
+S01,2,compound A,18.320134
+S01,4,compound A,23.177534
+S01,8,compound A,32.444548
+S01,12,compound A,31.796341
+S01,24,compound A,20.759164
+S02,0,compound A,5.870173
+S02,2,compound A,22.819422
+S02,4,compound A,28.639276
+S02,8,compound A,31.004501
+S02,12,compound A,31.085046
+S02,24,compound A,24.842955
+S03,0,compound A,4.7554948
+S03,2,compound A,18.201099
+S03,4,compound A,25.958768
+S03,8,compound A,27.641845
+S03,12,compound A,31.052371
+S03,24,compound A,21.91364
+S04,0,compound A,5.4294276
+S04,2,compound A,19.990179
+S04,4,compound A,26.750987
+S04,8,compound A,31.763065
+S04,12,compound A,32.711098
+S04,24,compound A,20.992891
+S05,0,compound A,4.1904547
+S05,2,compound A,18.569977
+S05,4,compound A,22.020291
+S05,8,compound A,31.375408
+S05,12,compound A,30.257172
+S05,24,compound A,32.897129
+S06,0,compound A,7.3125029
+S06,2,compound A,20.625379
+S06,4,compound A,25.327909
+S06,8,compound A,28.265108
+S06,12,compound A,30.641848
+S06,24,compound A,25.620396
+S07,0,compound A,8.2165041
+S07,2,compound A,22.165989
+S07,4,compound A,29.710471
+S07,8,compound A,32.374963
+S07,12,compound A,34.707047
+S07,24,compound A,24.469062
+S08,0,compound A,3.1251928
+S08,2,compound A,18.001669
+S08,4,compound A,24.166253
+S08,8,compound A,27.96497
+S08,12,compound A,27.477773
+S08,24,compound A,22.24082
+S01,0,compound B,9.5884097
+S01,2,compound B,14.372437
+S01,4,compound B,22.68805
+S01,8,compound B,23.112321
+S01,12,compound B,25.016397
+S01,24,compound B,21.109897
+S02,0,compound B,8.8642839
+S02,2,compound B,17.577534
+S02,4,compound B,22.011424
+S02,8,compound B,24.91522
+S02,12,compound B,24.058128
+S02,24,compound B,16.737944
+S03,0,compound B,4.7785832
+S03,2,compound B,12.959943
+S03,4,compound B,22.042277
+S03,8,compound B,24.431409
+S03,12,compound B,22.427322
+S03,24,compound B,16.808321
+S04,0,compound B,4.032111
+S04,2,compound B,15.612116
+S04,4,compound B,19.204961
+S04,8,compound B,23.314227
+S04,12,compound B,22.275896
+S04,24,compound B,17.731652
+S05,0,compound B,8.3862424
+S05,2,compound B,19.174972
+S05,4,compound B,20.343575
+S05,8,compound B,27.444629
+S05,12,compound B,25.246735
+S05,24,compound B,16.493678
+S06,0,compound B,1.6601461
+S06,2,compound B,13.806078
+S06,4,compound B,15.492657
+S06,8,compound B,17.472487
+S06,12,compound B,19.83653
+S06,24,compound B,21.110546
+S07,0,compound B,8.6206645
+S07,2,compound B,16.288254
+S07,4,compound B,21.050702
+S07,8,compound B,21.826134
+S07,12,compound B,20.783604
+S07,24,compound B,21.483614
+S08,0,compound B,8.0362978
+S08,2,compound B,14.895142
+S08,4,compound B,20.635004
+S08,8,compound B,22.816335
+S08,12,compound B,21.197879
+S08,24,compound B,17.55488

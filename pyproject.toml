@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "biology-data-viz-plotly"
+version = "1.0.0"
+description = "Interactive, tested biological data visualization patterns with Plotly"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{name = "Muhammad Bilal"}]
+keywords = ["plotly", "bioinformatics", "data-visualization", "genomics", "tutorial"]
+dependencies = [
+  "numpy>=1.26,<3",
+  "pandas>=2.1,<4",
+  "plotly>=6,<8",
+]
+
+[project.optional-dependencies]
+dev = [
+  "kaleido>=1.0,<2",
+  "matplotlib>=3.8,<4",
+  "mkdocs-material>=9.5,<10",
+  "nbformat>=5.10,<6",
+  "pytest>=8,<10",
+  "pytest-cov>=5,<8",
+  "ruff>=0.9,<1",
+]
+notebooks = [
+  "ipykernel>=6,<8",
+  "nbconvert>=7,<8",
+]
+
+[tool.setuptools.packages.find]
+include = ["bioviz_plotly*"]
+
+[tool.pytest.ini_options]
+addopts = "-ra --strict-markers --cov=bioviz_plotly --cov-report=term-missing --cov-fail-under=90"
+testpaths = ["tests"]
+
+[tool.coverage.run]
+branch = true
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

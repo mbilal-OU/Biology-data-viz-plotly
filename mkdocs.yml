@@ -1,0 +1,26 @@
+site_name: Interactive Biological Data Visualization with Plotly
+site_description: Tutorial-first, tested Plotly patterns for biology and bioinformatics
+site_url: https://mbilal-ou.github.io/Biology-data-viz-plotly/
+repo_url: https://github.com/mbilal-OU/Biology-data-viz-plotly
+repo_name: mbilal-OU/Biology-data-viz-plotly
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+  palette:
+    primary: blue
+    accent: orange
+nav:
+  - Home: index.md
+  - Visual gallery: gallery.md
+  - Setup and notebooks: setup.md
+  - Scientific practice: scientific-practice.md
+markdown_extensions:
+  - admonition
+  - attr_list
+  - pymdownx.details
+  - pymdownx.superfences
+  - tables
+strict: true
