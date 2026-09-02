@@ -129,6 +129,7 @@ docs/            documentation site and scientific-practice guide
 - [ggplot2](https://github.com/mbilal-OU/Biology-data-viz-ggplot2): R grammar-of-graphics tutorials.
 - [ggtree + ComplexHeatmap](https://github.com/mbilal-OU/Biology-data-viz-ggtree-complexheatmap): phylogenomics and aligned genomic matrices.
 - [Shiny](https://github.com/mbilal-OU/Biology-data-viz-shiny): reactive biological applications.
+- [Gnuplot](https://github.com/mbilal-OU/biology-data-viz-gnuplot): terminal-first, headless scientific graphics.
 
 ## Citation and license
 
