@@ -3,9 +3,9 @@ requires = ["setuptools>=75", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "biology-data-viz-plotly"
+name = "plotly-interactive-omics"
 version = "1.0.0"
-description = "Interactive, tested biological data visualization patterns with Plotly"
+description = "Tested interactive omics exploration patterns with Plotly."
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
@@ -16,6 +16,11 @@ dependencies = [
   "pandas>=2.1,<4",
   "plotly>=6,<8",
 ]
+
+[project.urls]
+Documentation = "https://mbilal-ou.github.io/plotly-interactive-omics/"
+Repository = "https://github.com/mbilal-OU/plotly-interactive-omics"
+Issues = "https://github.com/mbilal-OU/plotly-interactive-omics/issues"
 
 [project.optional-dependencies]
 dev = [

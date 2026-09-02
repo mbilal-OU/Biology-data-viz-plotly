@@ -189,7 +189,7 @@ def growth() -> None:
     ax.set(
         xlabel="Time (hours)",
         ylabel="Optical density",
-        title="Animated microbial growth response — static overview",
+        title="Animated microbial growth response: static overview",
     )
     ax.legend(frameon=False)
     save(fig, "09_animated_growth")

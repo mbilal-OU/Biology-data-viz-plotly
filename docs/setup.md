@@ -3,8 +3,8 @@
 ## Local installation
 
 ```bash
-git clone https://github.com/mbilal-OU/Biology-data-viz-plotly.git
-cd Biology-data-viz-plotly
+git clone https://github.com/mbilal-OU/plotly-interactive-omics.git
+cd plotly-interactive-omics
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -e .[dev,notebooks]

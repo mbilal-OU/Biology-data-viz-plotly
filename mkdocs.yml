@@ -1,8 +1,8 @@
-site_name: Interactive Biological Data Visualization with Plotly
-site_description: Tutorial-first, tested Plotly patterns for biology and bioinformatics
-site_url: https://mbilal-ou.github.io/Biology-data-viz-plotly/
-repo_url: https://github.com/mbilal-OU/Biology-data-viz-plotly
-repo_name: mbilal-OU/Biology-data-viz-plotly
+site_name: Interactive Omics Exploration with Plotly
+site_description: Tutorial-first, tested interactive figures for omics and bioinformatics
+site_url: https://mbilal-ou.github.io/plotly-interactive-omics/
+repo_url: https://github.com/mbilal-OU/plotly-interactive-omics
+repo_name: mbilal-OU/plotly-interactive-omics
 theme:
   name: material
   features:
@@ -15,6 +15,7 @@ theme:
 nav:
   - Home: index.md
   - Visual gallery: gallery.md
+  - Figure tutorials: figure-tutorials.md
   - Setup and notebooks: setup.md
   - Scientific practice: scientific-practice.md
 markdown_extensions:

@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this tutorial repository, please cite it using this metadata."
-title: "Interactive Biological Data Visualization with Plotly"
+title: "Interactive Omics Exploration with Plotly"
 version: 1.0.0
 date-released: 2026-08-30
 authors:
   - family-names: Bilal
     given-names: Muhammad
-repository-code: "https://github.com/mbilal-OU/Biology-data-viz-plotly"
+repository-code: "https://github.com/mbilal-OU/plotly-interactive-omics"
 license: MIT

@@ -1,16 +1,15 @@
-# Interactive Biological Data Visualization with Plotly
+# Interactive Omics Exploration with Plotly
 
-[![CI](https://github.com/mbilal-OU/Biology-data-viz-plotly/actions/workflows/ci.yml/badge.svg)](https://github.com/mbilal-OU/Biology-data-viz-plotly/actions/workflows/ci.yml)
-[![Docs](https://github.com/mbilal-OU/Biology-data-viz-plotly/actions/workflows/docs.yml/badge.svg)](https://github.com/mbilal-OU/Biology-data-viz-plotly/actions/workflows/docs.yml)
+[![CI](https://github.com/mbilal-OU/plotly-interactive-omics/actions/workflows/ci.yml/badge.svg)](https://github.com/mbilal-OU/plotly-interactive-omics/actions/workflows/ci.yml)
+[![Docs](https://github.com/mbilal-OU/plotly-interactive-omics/actions/workflows/docs.yml/badge.svg)](https://github.com/mbilal-OU/plotly-interactive-omics/actions/workflows/docs.yml)
 [![Python](https://img.shields.io/badge/python-3.10%2B-3776AB)](pyproject.toml)
 [![Plotly](https://img.shields.io/badge/Plotly-interactive-3F4F75)](https://plotly.com/python/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2E7D32)](LICENSE)
 
-A **public, tutorial-first portfolio of interactive biological visualization**.
-This repository goes beyond hovering over ordinary charts: it demonstrates
-validated data pipelines, purposeful interaction, custom hover content,
-subplots, animation, 3D projections, hierarchy, reproducible HTML export, and
-scientifically defensible interpretation.
+A **public, tutorial-first portfolio for interactive omics exploration**. Its
+distinctive role is direct interaction with biological results: identifiers and
+exact values in hover, zoom and selection, rotatable 3D projections, animation,
+hierarchical navigation, coordinated subplots, and reproducible HTML export.
 
 All datasets are deterministic simulations with documented structure. They
 support learning and testing; they are not experimental evidence.
@@ -24,22 +23,21 @@ support learning and testing; they are not experimental evidence.
 | Explore every figure | The ten-example gallery below |
 | Reuse tested figure functions | The `bioviz_plotly` package |
 | Review scientific limitations | [`docs/scientific-practice.md`](docs/scientific-practice.md) |
-| Browse the full documentation | [Documentation site](https://mbilal-ou.github.io/Biology-data-viz-plotly/) |
+| Browse the full documentation | [Documentation site](https://mbilal-ou.github.io/plotly-interactive-omics/) |
 
 ## Visual tutorial gallery
 
-Each preview opens the live interactive version after GitHub Pages deploys.
-Interactive HTML retains identifiers and exact values in hover and adds zoom,
-selection, rotation, hierarchy, or animation where those interactions answer a
-real analytical question.
+Click a title or preview to open the figure tutorial. Each tutorial links to the
+live interactive version, exact function, example data, own-data contract,
+interpretation, and scientific limits.
 
 | Interactive analysis | Interactive analysis |
 |---|---|
-| **Differential-expression dashboard**<br>[![Volcano and MA dashboard](figures/01_differential_expression.png)](https://mbilal-ou.github.io/Biology-data-viz-plotly/interactive/01_differential_expression.html)<br>[Open interactive figure](https://mbilal-ou.github.io/Biology-data-viz-plotly/interactive/01_differential_expression.html) · Volcano and MA views with explicit FDR and effect-size thresholds. | **Subject-aware time course**<br>[![Cytokine time course](figures/02_cytokine_timecourse.png)](https://mbilal-ou.github.io/Biology-data-viz-plotly/interactive/02_cytokine_timecourse.html)<br>[Open interactive figure](https://mbilal-ou.github.io/Biology-data-viz-plotly/interactive/02_cytokine_timecourse.html) · Individual trajectories remain visible beneath group means. |
-| **Microbiome composition**<br>[![Microbiome composition](figures/03_microbiome_composition.png)](https://mbilal-ou.github.io/Biology-data-viz-plotly/interactive/03_microbiome_composition.html)<br>[Open interactive figure](https://mbilal-ou.github.io/Biology-data-viz-plotly/interactive/03_microbiome_composition.html) · Faceted, normalized composition with exact counts and percentages in hover. | **CLR microbiome heatmap**<br>[![CLR heatmap](figures/04_microbiome_clr_heatmap.png)](https://mbilal-ou.github.io/Biology-data-viz-plotly/interactive/04_microbiome_clr_heatmap.html)<br>[Open interactive figure](https://mbilal-ou.github.io/Biology-data-viz-plotly/interactive/04_microbiome_clr_heatmap.html) · Explicit zero replacement and centered-log-ratio transformation. |
-| **Pangenome PCA in 3D**<br>[![Pangenome PCA](figures/05_pangenome_pca_3d.png)](https://mbilal-ou.github.io/Biology-data-viz-plotly/interactive/05_pangenome_pca_3d.html)<br>[Open interactive figure](https://mbilal-ou.github.io/Biology-data-viz-plotly/interactive/05_pangenome_pca_3d.html) · Rotatable projection computed from binary gene presence–absence. | **Sequencing-QC dashboard**<br>[![Sequencing QC](figures/06_sequencing_qc_dashboard.png)](https://mbilal-ou.github.io/Biology-data-viz-plotly/interactive/06_sequencing_qc_dashboard.html)<br>[Open interactive figure](https://mbilal-ou.github.io/Biology-data-viz-plotly/interactive/06_sequencing_qc_dashboard.html) · Coordinated read-depth, Q30, GC, and mapping panels. |
-| **Genome-wide Manhattan plot**<br>[![Manhattan plot](figures/07_variant_manhattan.png)](https://mbilal-ou.github.io/Biology-data-viz-plotly/interactive/07_variant_manhattan.html)<br>[Open interactive figure](https://mbilal-ou.github.io/Biology-data-viz-plotly/interactive/07_variant_manhattan.html) · Cumulative genomic coordinates, identifiers in hover, and an explicit threshold. | **Expression distributions**<br>[![Expression violins](figures/08_expression_violin.png)](https://mbilal-ou.github.io/Biology-data-viz-plotly/interactive/08_expression_violin.html)<br>[Open interactive figure](https://mbilal-ou.github.io/Biology-data-viz-plotly/interactive/08_expression_violin.html) · Violin, box, and observed samples shown together. |
-| **Animated growth response**<br>[![Growth curves](figures/09_animated_growth.png)](https://mbilal-ou.github.io/Biology-data-viz-plotly/interactive/09_animated_growth.html)<br>[Open animated figure](https://mbilal-ou.github.io/Biology-data-viz-plotly/interactive/09_animated_growth.html) · Stable-axis animation preserves experimental context across time. | **Pathway hierarchy**<br>[![Pathway hierarchy](figures/10_pathway_sunburst.png)](https://mbilal-ou.github.io/Biology-data-viz-plotly/interactive/10_pathway_sunburst.html)<br>[Open interactive figure](https://mbilal-ou.github.io/Biology-data-viz-plotly/interactive/10_pathway_sunburst.html) · Drillable hierarchy of observed counts, clearly separated from enrichment. |
+| [**Differential-expression dashboard**](docs/figure-tutorials.md#01-differential-expression-dashboard)<br>[![Volcano and MA dashboard](figures/01_differential_expression.png)](docs/figure-tutorials.md#01-differential-expression-dashboard)<br>[Open interactive figure](https://mbilal-ou.github.io/plotly-interactive-omics/interactive/01_differential_expression.html) · Volcano and MA views with explicit FDR and effect-size thresholds. | [**Subject-aware time course**](docs/figure-tutorials.md#02-subject-aware-time-course)<br>[![Cytokine time course](figures/02_cytokine_timecourse.png)](docs/figure-tutorials.md#02-subject-aware-time-course)<br>[Open interactive figure](https://mbilal-ou.github.io/plotly-interactive-omics/interactive/02_cytokine_timecourse.html) · Individual trajectories remain visible beneath group means. |
+| [**Microbiome composition**](docs/figure-tutorials.md#03-microbiome-composition)<br>[![Microbiome composition](figures/03_microbiome_composition.png)](docs/figure-tutorials.md#03-microbiome-composition)<br>[Open interactive figure](https://mbilal-ou.github.io/plotly-interactive-omics/interactive/03_microbiome_composition.html) · Normalized composition with exact values in hover. | [**CLR microbiome heatmap**](docs/figure-tutorials.md#04-clr-microbiome-heatmap)<br>[![CLR heatmap](figures/04_microbiome_clr_heatmap.png)](docs/figure-tutorials.md#04-clr-microbiome-heatmap)<br>[Open interactive figure](https://mbilal-ou.github.io/plotly-interactive-omics/interactive/04_microbiome_clr_heatmap.html) · Explicit zero replacement and centered-log-ratio transformation. |
+| [**Pangenome PCA in 3D**](docs/figure-tutorials.md#05-pangenome-pca-in-3d)<br>[![Pangenome PCA](figures/05_pangenome_pca_3d.png)](docs/figure-tutorials.md#05-pangenome-pca-in-3d)<br>[Open interactive figure](https://mbilal-ou.github.io/plotly-interactive-omics/interactive/05_pangenome_pca_3d.html) · Rotatable projection computed from binary gene presence-absence. | [**Sequencing-QC dashboard**](docs/figure-tutorials.md#06-sequencing-qc-dashboard)<br>[![Sequencing QC](figures/06_sequencing_qc_dashboard.png)](docs/figure-tutorials.md#06-sequencing-qc-dashboard)<br>[Open interactive figure](https://mbilal-ou.github.io/plotly-interactive-omics/interactive/06_sequencing_qc_dashboard.html) · Coordinated read-depth, Q30, GC, and mapping panels. |
+| [**Genome-wide Manhattan plot**](docs/figure-tutorials.md#07-genome-wide-manhattan-plot)<br>[![Manhattan plot](figures/07_variant_manhattan.png)](docs/figure-tutorials.md#07-genome-wide-manhattan-plot)<br>[Open interactive figure](https://mbilal-ou.github.io/plotly-interactive-omics/interactive/07_variant_manhattan.html) · Cumulative genomic coordinates, identifiers in hover, and an explicit threshold. | [**Expression distributions**](docs/figure-tutorials.md#08-expression-distributions)<br>[![Expression violins](figures/08_expression_violin.png)](docs/figure-tutorials.md#08-expression-distributions)<br>[Open interactive figure](https://mbilal-ou.github.io/plotly-interactive-omics/interactive/08_expression_violin.html) · Violin, box, and observed samples shown together. |
+| [**Animated growth response**](docs/figure-tutorials.md#09-animated-growth-response)<br>[![Growth curves](figures/09_animated_growth.png)](docs/figure-tutorials.md#09-animated-growth-response)<br>[Open animated figure](https://mbilal-ou.github.io/plotly-interactive-omics/interactive/09_animated_growth.html) · Stable-axis animation preserves experimental context across time. | [**Pathway hierarchy**](docs/figure-tutorials.md#10-pathway-hierarchy)<br>[![Pathway hierarchy](figures/10_pathway_sunburst.png)](docs/figure-tutorials.md#10-pathway-hierarchy)<br>[Open interactive figure](https://mbilal-ou.github.io/plotly-interactive-omics/interactive/10_pathway_sunburst.html) · Drillable hierarchy of observed counts, clearly separated from enrichment. |
 
 ## What this repository demonstrates
 
@@ -56,8 +54,8 @@ real analytical question.
 ## Quick start
 
 ```bash
-git clone https://github.com/mbilal-OU/Biology-data-viz-plotly.git
-cd Biology-data-viz-plotly
+git clone https://github.com/mbilal-OU/plotly-interactive-omics.git
+cd plotly-interactive-omics
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -e .[dev,notebooks]
@@ -123,13 +121,13 @@ docs/            documentation site and scientific-practice guide
 
 ## Visualization portfolio series
 
-- [Seaborn](https://github.com/mbilal-OU/biology-data-viz-seaborn): statistical visual grammar and omics exploration.
-- [Matplotlib](https://github.com/mbilal-OU/biology-data-viz-matplotlib): custom scientific figure engineering.
+- [Seaborn](https://github.com/mbilal-OU/seaborn-biological-statistics): statistical visual grammar and omics exploration.
+- [Matplotlib](https://github.com/mbilal-OU/matplotlib-genomic-figures): custom scientific figure engineering.
 - **Plotly**: interactive exploration and shareable HTML artifacts.
-- [ggplot2](https://github.com/mbilal-OU/Biology-data-viz-ggplot2): R grammar-of-graphics tutorials.
-- [ggtree + ComplexHeatmap](https://github.com/mbilal-OU/Biology-data-viz-ggtree-complexheatmap): phylogenomics and aligned genomic matrices.
-- [Shiny](https://github.com/mbilal-OU/Biology-data-viz-shiny): reactive biological applications.
-- [Gnuplot](https://github.com/mbilal-OU/biology-data-viz-gnuplot): terminal-first, headless scientific graphics.
+- [ggplot2](https://github.com/mbilal-OU/ggplot2-omics-grammar): R grammar-of-graphics tutorials.
+- [ggtree + ComplexHeatmap](https://github.com/mbilal-OU/ggtree-complexheatmap-phylogenomics): phylogenomics and aligned genomic matrices.
+- [Shiny](https://github.com/mbilal-OU/shiny-omics-explorer): reactive biological applications.
+- [Gnuplot](https://github.com/mbilal-OU/gnuplot-bioinformatics-cli): terminal-first, headless scientific graphics.
 
 ## Citation and license
 
