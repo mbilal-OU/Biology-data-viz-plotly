@@ -1,6 +1,5 @@
 from pathlib import Path
 
-
 FIGURES = [
     "01_differential_expression.png",
     "02_cytokine_timecourse.png",
