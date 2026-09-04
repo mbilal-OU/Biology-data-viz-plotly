@@ -57,7 +57,24 @@ interpretation, and scientific limits.
 git clone https://github.com/mbilal-OU/plotly-interactive-omics.git
 cd plotly-interactive-omics
 python -m venv .venv
+```
+
+Activate the environment for your shell:
+
+```bash
+# macOS/Linux
 source .venv/bin/activate
+
+# Windows PowerShell
+.\.venv\Scripts\Activate.ps1
+
+# Windows Command Prompt
+.venv\Scripts\activate.bat
+```
+
+Then install the tutorial dependencies and launch Jupyter:
+
+```bash
 python -m pip install -e .[dev,notebooks]
 jupyter lab
 ```
